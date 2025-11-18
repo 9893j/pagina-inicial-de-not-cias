@@ -255,3 +255,71 @@ p {
   }
 }
 
+
+#menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100vh;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 4rem 2rem;
+    font-size: 1.5rem;
+
+    /* comece fora da tela */
+    transform: translateX(100%);
+    opacity: 0;
+    pointer-events: none;
+    
+    /* animação suave */
+    transition: .4s ease-in-out;
+}
+
+/* QUANDO ATIVO */
+#menu.active {
+    transform: translateX(0);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+
+/* MENU MOBILE EM TELA CHEIA */
+#menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 70%; /* ocupa parte da tela como no Figma */
+    background: white;
+
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    padding: 5rem 2rem;
+
+    transform: translateX(100%);
+    opacity: 0;
+    pointer-events: none;
+
+    transition: .35s ease-in-out;
+}
+
+/* quando ativa */
+#menu.active {
+    transform: translateX(0);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* ESTILO DOS LINKS */
+#menu li {
+    font-size: 1.5rem;
+    color: hsl(240, 100%, 5%);
+    font-weight: 600;
+}
+
+

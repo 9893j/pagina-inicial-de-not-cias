@@ -204,3 +204,80 @@ p{
 }
 
 /* ======== MOBILE ======== */
+@media (max-width: 1334px) {
+    .navbar ul {
+        display: none;
+    }
+
+    .nav {
+        display: block;
+        cursor: pointer;
+    }
+
+    .nav{
+        margin: auto 50px;
+    }
+
+    .hamburger{
+        opacity: 0.7;
+    }
+
+    #menu{
+        display: none;
+    }
+
+    #menu.active{
+        display: block;
+    }
+
+    #menu ul{
+        align-items: center;
+        flex-direction: column;
+        gap: 1.5rem;
+        width: 100%;
+        height: 100vh;
+        
+    }
+
+
+    
+
+    
+
+    .main-article {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .content, .New {
+        width: 90%;
+    }
+
+    .content img{
+        height: auto;
+        width: 90%;
+    }
+
+    .content .area{
+        flex-direction: column;
+        width: 80%;
+    }
+
+    .tops {
+        flex-direction: column;
+    }
+
+    .tops article {
+        align-items: center;
+        width: 50%;
+    }
+
+    .tops article > div {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .tops article > img {
+        display: flex;
+    }
+}
