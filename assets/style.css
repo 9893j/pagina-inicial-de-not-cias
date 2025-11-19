@@ -177,7 +177,7 @@ p{
 .tops span{
     font-size: 2rem;
     font-weight: bold;
-    color: hsl(5, 85%, 63%);
+    color: hsl(5, 85%, 51%);
     opacity: 0.5;
     cursor: pointer;
     transition: 0.2s;
@@ -222,26 +222,47 @@ p{
         opacity: 0.7;
     }
 
-    #menu{
-        display: none;
-    }
-
+    /*==================*/
+    /** QUANDO ATIVAR **/
+    /*=================*/
     #menu.active{
-        display: block;
+        transform: translateX(0);
+        opacity: 1;
+        pointer-events: auto;
     }
-
-    #menu ul{
-        align-items: center;
-        flex-direction: column;
-        gap: 1.5rem;
-        width: 100%;
+    /*MENU EM TELA CHEIA*/
+    #menu{
+        position: fixed;
+        top: 0;
+        right: 0;
         height: 100vh;
-        
+        width: 80%;
+        background: white;
+        color: black;
+        border: 0.7px solid hsl(14, 80%, 42%);
+        border-radius: 20px;
+
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        padding: 5rem 2rem;
+
+        transform: translateX(100%);
+        opacity: 0;
+        pointer-events: none;
+
+        transition: .35s ease-in-out;
+    }
+    #menu li{
+        font-size: 1.5rem;
+        color: hsl(240, 100%, 5%);
+        font-weight: 600;
     }
 
-
-    
-
+    #menu li:hover{
+        color: hsl(5, 85%, 63%);
+    }
+   
     
 
     .main-article {
@@ -269,15 +290,35 @@ p{
 
     .tops article {
         align-items: center;
-        width: 50%;
+        justify-content: space-between;
+        width: 100%;
     }
 
     .tops article > div {
-        flex-direction: column;
-        gap: 0.5rem;
+        justify-content: space-between;
+        gap: 1rem;
+        width: 100%;
     }
 
     .tops article > img {
-        display: flex;
+        display: block;
+        align-items: right;
+        width: 5%;
+    }
+
+    .tops article div > div{
+        flex-direction: column;
+        width: 250%;
+        align-items: center;
+        
+    }
+
+    .tops h3{
+        font-size: 2rem;
+    }
+
+    .tops p{
+        font-size: 1.3rem;
+        color: hsl(236, 13%, 42%);
     }
 }
